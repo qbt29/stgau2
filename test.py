@@ -1,1 +1,1 @@
-print("Hello stgau")
+print("Hello stgau!\n"*2)
